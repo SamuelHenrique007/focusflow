@@ -304,7 +304,7 @@ A aplicação encontra-se implantada na plataforma Render.
 Acesse a aplicação através do link:
 
 ```bash
-https://focusflow02.onrender.com
+https://focusflow-lqie.onrender.com
 ```
 
 ## Serviços utilizados no deploy
